@@ -10922,6 +10922,16 @@ python3-validators:
   ubuntu:
     '*': [python3-validators]
     focal: null
+python3-vcs2l:
+  debian:
+    '*': [python3-vcs2l]
+    bullseye: null
+  osx:
+    pip:
+      packages: [vcs2l]
+  ubuntu:
+    '*': [python3-vcs2l]
+    focal: null
 python3-vcstool:
   alpine: [vcstool]
   debian: [python3-vcstool]
